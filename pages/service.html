@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senbuilder | Services</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+    <header class="services">
+        <div class="rail"></div>
+         <div class="navbar">
+            <a href="../index.html" class="logo"><img src="../img/logo.png" alt="logo"></a>
+            <a href="tel:0522892318" class="tel"><i class="fa-solid fa-phone"></i>+212 5228-92318</a>
+            <button class="open"><i class="fa-solid fa-bars"></i></button>
+            <nav class="navbar-mobile scrollbars">
+                <button class="close"><i class="fa-solid fa-xmark"></i></button>
+                <ul class="menu-list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li>
+                        <a href="./service.html">Médecine générale <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="./service.html">Maladies Aigues</a></li>
+                            <li><a href="./service.html">Maladies Chroniques</a></li>
+                            <li><a href="./service.html">Urgence</a></li>
+                            <li>
+                                <a href="./service.html">Soins et traitements <i class="fa-solid fa-chevron-down"></i></a>
+                                <ul class="submenu">
+                                    <li><a href="./service.html">Soins infirmiers</a></li>
+                                    <li><a href="./service.html">Médecine complémentaire</a></li>
+                                    <li><a href="./service.html">Autres services</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./service.html">Gynécologie - Obstétrique <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li>
+                                <a href="./service.html">Gynécologie <i class="fa-solid fa-chevron-down"></i></a>
+                                <ul class="submenu">
+                                    <li><a href="./service.html">Pathologie Féminine</a></li>
+                                    <li><a href="./service.html">Infection Féminine</a></li>
+                                    <li><a href="./service.html">Pose et Ablation de Stérilet</a></li>
+                                    <li><a href="./service.html">Dépistage Cancer du Col</a></li>
+                                    <li><a href="./service.html">Hifu Vaginal</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="./service.html">Obstétrique <i class="fa-solid fa-chevron-down"></i></a>
+                                <ul class="submenu">
+                                    <li><a href="./service.html">Suivi de grossesse</a></li>
+                                    <li><a href="./service.html">Bilan Biologique</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./service.html">Echographie <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="./service.html">Echographie Thyroïdien</a></li>
+                            <li>
+                                <a href="./service.html">Échographie abdominale <i class="fa-solid fa-chevron-down"></i></a>
+                                <ul class="submenu">
+                                    <li><a href="./service.html">Échographie hépatique (foie et voies biliaires)</a></li>
+                                    <li><a href="./service.html">Échographie rénale</a></li>
+                                    <li><a href="./service.html">Échographie pancréatique</a></li>
+                                    <li><a href="./service.html">Échographie digestive (intestins, côlon)</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./service.html">Echographie Mammaires</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./service.html">Petite Chirurgie <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="./service.html">Les Kystes</a></li>
+                            <li><a href="./service.html">Ongles incarné</a></li>
+                            <li><a href="./service.html">Biopsie Cutanée</a></li>
+                            <li><a href="./service.html">Lipome</a></li>
+                            <li><a href="./service.html">Ablation de Verrue</a></li>
+                            <li><a href="./service.html">Condylom Génital</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./service.html">Laser Epilatoire</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="banner interne">
+            <img src="../img/banner/services.jpg" alt="Image">
+            <div class="item">
+                <h1>Nos services</h1>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="service-list">
+            <div class="service-menu">
+                <div class="filter">
+                    <h4>Services</h4>
+                    <div class="checkbox">
+                        <label class="filterChecked"><input type="radio" name='check' rel="service-1" onchange="change()" checked/>Restaurations dentaires<i class="fa-solid fa-arrow-right"></i></label>
+                     </div>
+                    <div class="checkbox">
+                        <label class="filterChecked"><input type="radio" name='check' rel="service-2" onchange="change()"/>Soins de prévention<i class="fa-solid fa-arrow-right"></i></label>
+                    </div>
+                    <div class="checkbox">
+                        <label class="filterChecked"><input type="radio" name='check' rel="service-3" onchange="change()"/>Traitements d'orthodontie<i class="fa-solid fa-arrow-right"></i></label>
+                    </div>
+                    <div class="checkbox">
+                        <label class="filterChecked"><input type="radio" name='check' rel="service-4" onchange="change()"/>Chirurgie dentaire<i class="fa-solid fa-arrow-right"></i></label>
+                    </div>
+                </div>
+            </div>
+            <div class="service-container">
+                <div class="result">
+                    <div class="service service-1">
+                        <h3>Restaurations dentaires</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident possimus ipsum fuga odio officiis consequuntur, vitae autem, necessitatibus nesciunt, id aliquid quidem placeat ipsa cupiditate. Quos dignissimos iure soluta tempora?</p>
+                        <div class="gallery">
+                            <div class="item">
+                                <img src="../img/services/s1.jpg" alt="Image">
+                            </div>
+                            <div class="item">
+                                <img src="../img/services/s2.jpg" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service service-2">
+                        <h3>Soins de prévention</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident possimus ipsum fuga odio officiis consequuntur, vitae autem, necessitatibus nesciunt, id aliquid quidem placeat ipsa cupiditate. Quos dignissimos iure soluta tempora?</p>
+                        <div class="gallery">
+                            <div class="item">
+                                <img src="../img/services/s3.jpg" alt="Image">
+                            </div>
+                            <div class="item">
+                                <img src="../img/services/s4.jpg" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service service-3">
+                        <h3>Traitements d'orthodontie</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident possimus ipsum fuga odio officiis consequuntur, vitae autem, necessitatibus nesciunt, id aliquid quidem placeat ipsa cupiditate. Quos dignissimos iure soluta tempora?</p>
+                        <div class="gallery">
+                            <div class="item">
+                                <img src="../img/services/s-5.jpg" alt="Image">
+                            </div>
+                            <div class="item">
+                                <img src="../img/services/s-6.jpg" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service service-4">
+                        <h3>Chirurgie dentaire</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident possimus ipsum fuga odio officiis consequuntur, vitae autem, necessitatibus nesciunt, id aliquid quidem placeat ipsa cupiditate. Quos dignissimos iure soluta tempora?</p>
+                        <div class="gallery">
+                            <div class="item">
+                                <img src="../img/services/s-7.jpg" alt="Image">
+                            </div>
+                            <div class="item">
+                                <img src="../img/services/s-8.jpg" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="map">
+            <div class="title" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Location</span>
+                <h2>Où nous trouver</h2>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5393202010314!2d-7.635305!3d33.5913085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d2ecfc7ad733%3A0xdb73d8173c28d8c5!2sDr%20Diouf%20Mouhsine%20-%20Centre%20Dentaire%20Diouf!5e0!3m2!1sfr!2sma!4v1696492360881!5m2!1sfr!2sma" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="bande1">
+            <div class="bloc" data-aos="fade-up" data-aos-duration="1000">
+                <img src="../img/logo.png" alt="logo du site">
+                <p>Chez <b>Dr Lamrani Sanaa</b>, nous créons des sourires qui illuminent votre vie.</p>
+                <ul class="social">
+                    <li>
+                        <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="bloc" data-aos="fade-up" data-aos-duration="1000">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Soins de prévention</a></li>
+                    <li><a href="#">Restaurations dentaires</a></li>
+                    <li><a href="#">Traitements d'orthodontie</a></li>
+                </ul>
+            </div>
+            <div class="bloc" data-aos="fade-up" data-aos-duration="1000">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="#">Le cabinet</a></li>
+                    <li><a href="#">Nos services</a></li>
+                    <li><a href="#">Galerie photos</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="bloc" data-aos="fade-up" data-aos-duration="1000">
+                <h4>Newsletter</h4>
+                <p>Inscrivez-vous aux alertes de l’industrie, aux réflexions et aux idées de <b>Dr Lamrani Sanaa</b></p>
+                <form action="#">
+                    <input type="text" name="newsletter" placeholder="Your email">
+                    <i class="fa-solid fa-circle-chevron-right"></i>
+                </form>
+                <p>Une question ? <b>clickez ici</b></p>
+            </div>
+        </div>
+        <div class="bande2">
+            <p>Termes et conditions - Politique de confidentialité - Sitemap</p>
+            <p>@2023 Dr Lamrani Sanaa, by <b>DCS</b> with <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </footer>
+    <script src="../public/js/script.js"></script>
+</body>
+</html>
